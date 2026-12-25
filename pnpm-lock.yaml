@@ -211,7 +211,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-easy-crop:
         specifier: ^6.2.5
-        version: 6.2.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 6.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       shadcn:
         specifier: ^4.23.0
         version: 4.24.1
@@ -2731,8 +2731,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-easy-crop@6.2.5:
-    resolution: {integrity: sha512-NoJ+mtq7vNu6b77VDT1g4D3GXrhp5N4zKR0r63yUbQzbUkr6/aPibFXAOEzxZcHfUB2/R4KwxOU8g3eB7hnKjQ==}
+  react-easy-crop@6.3.0:
+    resolution: {integrity: sha512-zMee+x6JaRPNY0c/5B1yURq9Blt9dyyfHpl3EHR8IB3BT6EcU0xCgqUYDIiGrmZrAaSpxDwrJBe9lVdcJ3XWkA==}
     peerDependencies:
       '@types/react': '*'
       react: '>=16.4.0'
@@ -5574,7 +5574,7 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-easy-crop@6.2.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-easy-crop@6.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       normalize-wheel: 1.0.1
       react: 19.3.1
